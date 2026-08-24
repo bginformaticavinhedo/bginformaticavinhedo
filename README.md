@@ -59,6 +59,6 @@ Nossa missão é ser o parceiro estratégico de tecnologia da sua empresa, ofere
 
 ---
 
-*Vinhedo – SP | BG Soluções de Tecnologia da Informação © 2024*
+*Vinhedo – SP | BG Soluções de Tecnologia da Informação © 2026*
 
 </div>
