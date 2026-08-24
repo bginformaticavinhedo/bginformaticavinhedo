@@ -50,28 +50,6 @@ Nossa missão é ser o parceiro estratégico de tecnologia da sua empresa, ofere
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bginformaticavinhedo&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bginformaticavinhedo&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
-
-</div>
-
----
-
-## 📁 Repositórios em Destaque
-
-<div align="center">
-
-[![loginSites](https://github-readme-stats.vercel.app/api/pin/?username=bginformaticavinhedo&repo=loginSites&theme=tokyonight&hide_border=true)](https://github.com/bginformaticavinhedo/loginSites)
-
-</div>
-
----
-
 ## 📬 Contato
 
 <div align="center">
